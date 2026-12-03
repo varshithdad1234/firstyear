@@ -1,0 +1,99 @@
+1. HTML is a web development programing used to create static websites
+Ex: Youtube, Cricbuzz, KLUerp
+2. The structure of HTML program 
+i. HTML program is a collection of different tags
+ii. Every tag must maintain open and closed tags
+Ex: <html> is a open tag
+    </html> is a closed tag
+----------------------------
+STRUCTURE OF HTML PROGRAM:
+----------------------------
+<!Doctype>
+
+<html>
+
+<title>
+
+</title>
+
+<body>
+----------------------
+----------------------
+----------------------
+
+</body>
+
+</html>
+--------------------------------------------------------
+VARIOUS TAGS USED IN WEB DEVELOPMENT OR WEB DESING:
+--------------------------------------------------------
+1.HEADING TAGS:
+<h1></h1>
+<h2></h2>
+<h3></h3>
+<h4></h4>
+<h5></h5>
+<h6></h6>
+
+<h1>Full stack web development</h1>
+<h3>Sub heading</h3>
+------------------------------------------------------------
+my name is Varshith I am from cse1 dept
+
+<p>my name is Varshith I am from cse1 dept</p>
+<br>...break tag or self ended tag
+Ex : 
+<p>my name is Harsha <br> i am study engineering</p>
+<hr>......for horizontal line</hr>
+----------------------------
+Example:
+write  an html program to the display an employee table with the following details 
+empId 
+empname
+empsalary
+empimage 
+edit
+delete
+
+sol)
+<table>.........</table>
+<tr>...........</tr>..Table row 
+<th>......</th>..Table heading
+<td>.......</td>..Table data 
+-------------------------------------
+IMAGE TAG:
+-------------------------------------
+After creating the folder , place an image into the folder
+I have given an image in telegram, download that image and place that image into the folder s-15
+
+After paste the image into my folder , kindly check the name of the image 
+Ex:
+my image is : images.webp
+
+How to display an image on webpage?
+
+<img src="name of the image along with extension" alt="not found", width = 50px and height = 50px>
+
+<img src="name of the image along with extension" alt="not found", width = 50px and height = 50px>
+
+--------------------------------------------------------------------------------------------
+https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css
+---------------------------------------------------------------------------------------------
+
+What is CSS?
+
+Cascading Style sheets.
+
+used to beautify the HTML pages.
+
+How many ways we can apply CSS to an HTML Document?
+
+1.Inline CSS
+2.Internal CSS
+3.External CSS and for every allow us to apply various ways to arrange element in web page
+
+1.css to a tag
+2.css ta a ID
+3.css to a class
+
+
